@@ -44,6 +44,8 @@ INSTALLED_APPS = [
     'account.apps.AccountConfig',
 ]
 
+LOGIN_URL = 'account/login'
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
